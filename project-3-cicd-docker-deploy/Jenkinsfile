@@ -3,7 +3,7 @@ pipeline {
 
   environment {
     PROJECT_DIR = "project-3-cicd-docker-deploy"
-    IMAGE_NAME = "csharvanan/my-app"
+    IMAGE_NAME = "csharvanan/my-app/practice-1-nodejs"
     IMAGE_TAG = "${BUILD_NUMBER}"
     CONTAINER_NAME = "backend-express-d1"
     EMAIL_TO = "sarotrix@gmail.com"
