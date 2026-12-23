@@ -3,11 +3,11 @@ pipeline {
 
   environment {
     PROJECT_DIR = "project-4-multibranch-pipeline"
-    IMAGE_NAME = "venkatesan004/project-4-multibranch-pipeline"
+    IMAGE_NAME = "csharvanan/project-4-multibranch-pipeline"
     IMAGE_TAG = "${BUILD_NUMBER}"
     CONTAINER_NAME = "project-4-multibranch-pipeline"
-    EMAIL_TO = "venkatesangunaraj@gmail.com"
-    DOCKER_CREDENTIALS = "dockerhub-credentials"
+    EMAIL_TO = "sarotrix@gmail.com"
+    DOCKER_CREDENTIALS = "docker-credentials"
   }
 
   stages {
